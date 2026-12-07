@@ -1,0 +1,1 @@
+basedir valve gamedir valve title "Half-Life" startmap c0a0 trainmap t0a0

@@ -1,0 +1,20 @@
+nohup: ignoring input
+[14:45:09] /workspaces/webxash-server/server-hl is working directory now
+[0m[14:45:09] Adding directory: ./
+[0m[14:45:09] FS_AddGameHierarchy( valve )
+[0m[14:45:09] Adding directory: valve_downloads/
+[0m[14:45:10] Adding directory: valve/
+[0m[14:45:10] Adding directory: valve/custom/
+[0m[14:45:10] [1;33mWarning: [0mSV_LoadProgs: couldn't get physics API
+[0m[14:45:10] Dll loaded for game [1;32m"Half-Life"
+[0m[14:45:10] [1;33mWarning: [0mTLS: CA bundle 'cacert.pem' not found; HTTPS verification will fail
+[0m[14:45:10] execing [1;32mskill.cfg[0m
+[0m[14:45:10] execing [1;32mserver.cfg[0m
+[0m[14:45:10] Server IPv4 address 127.0.0.1:27015
+[0m[14:45:10] Cvar_Set: variable 'room_type' not found
+[0m[14:45:10] execing [1;32mmaps/crossfire_load.cfg[0m
+[0m[14:45:10] execing [1;32mgame.cfg[0m
+[0m[14:45:11] Cvar_Set: variable 'v_dark' not found
+[0m[14:45:11] 12 player server started
+[0m[14:46:58] Custom resource propagation complete.
+[0m
